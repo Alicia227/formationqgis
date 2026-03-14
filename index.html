@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIG Formation - Plateforme de Formation QGIS</title>
+    <meta name="description" content="Plateforme de formation aux Systèmes d'Information Géographique (SIG) avec QGIS - 20 modules de formation">
+    
+    <!-- Polices -->
+    <link href="https://fonts.googleapis.com/css2?family=Cambria&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            font-family: 'Candara', 'Segoe UI', sans-serif;
+        }
+        
+        .title-cambria {
+            font-family: 'Cambria', 'Times New Roman', serif;
+        }
+        
+        body {
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #064e3b, #0d9488);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .container {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            max-width: 500px;
+            text-align: center;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+        }
+        
+        .logo {
+            width: 100px;
+            height: 100px;
+            background: linear-gradient(135deg, #059669, #0d9488);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+        }
+        
+        .logo svg {
+            width: 50px;
+            height: 50px;
+            color: white;
+        }
+        
+        h1 {
+            font-family: 'Cambria', serif;
+            font-size: 28px;
+            color: #064e3b;
+            margin-bottom: 10px;
+        }
+        
+        h2 {
+            font-size: 18px;
+            color: #0d9488;
+            font-weight: normal;
+            margin-bottom: 30px;
+        }
+        
+        .btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #059669, #0d9488);
+            color: white;
+            padding: 15px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: bold;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 30px rgba(5, 150, 105, 0.4);
+        }
+        
+        .info {
+            margin-top: 30px;
+            padding: 20px;
+            background: #f0fdfa;
+            border-radius: 10px;
+        }
+        
+        .info p {
+            margin: 5px 0;
+            color: #374151;
+            font-size: 16px;
+        }
+        
+        .credentials {
+            margin-top: 20px;
+            padding: 15px;
+            background: #fef3c7;
+            border-radius: 10px;
+            text-align: left;
+        }
+        
+        .credentials h3 {
+            margin: 0 0 10px 0;
+            color: #92400e;
+            font-family: 'Cambria', serif;
+        }
+        
+        .credentials code {
+            display: block;
+            background: white;
+            padding: 10px;
+            border-radius: 5px;
+            margin: 5px 0;
+            font-family: monospace;
+            color: #059669;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/>
+            </svg>
+        </div>
+        
+        <h1>🗺️ SIG Formation</h1>
+        <h2>Plateforme de Formation QGIS</h2>
+        
+        <a href="http://localhost:3000" class="btn">Accéder à la Plateforme →</a>
+        
+        <div class="info">
+            <p><strong>📚 20 Modules</strong> de formation</p>
+            <p><strong>⏱️ 20+ heures</strong> de contenu</p>
+            <p><strong>💰 3000 FCFA</strong> la formation</p>
+            <p><strong>👤 80 places</strong> disponibles</p>
+        </div>
+        
+        <div class="credentials">
+            <h3>🔑 Accès Administrateur</h3>
+            <p><strong>Nom :</strong> <code>ADF</code></p>
+            <p><strong>Prénom :</strong> <code>Géraud</code></p>
+            <p><strong>Code Admin :</strong> <code>ADMIN-SIG-2024-MASTER</code></p>
+        </div>
+    </div>
+</body>
+</html>
